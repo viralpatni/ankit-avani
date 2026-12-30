@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Ankit and Avani Wedding Invitation</title>
-<meta name="claude:search" content="A phone-first animated wedding invitation for Ankit and Avani. It opens with ornate maroon and gold double doors and includes the wedding date, family names, Mehndi, Basan, Mayara, Haldi, Sangeet, wedding ceremony, reception and dinner, venue map, and thank-you cards with previous/next navigation and replay.">
+<meta name="claude:search" content="A phone-first animated wedding invitation for Ankit and Avani. It opens with ornate maroon and gold double doors and includes the wedding date, family names, Mehndi, Basan, Mayara, Haldi, Sangeet, Panigrahan Sanskar, Nikasi, Pheras, Reception and Dinner, venue map, and thank-you cards with previous/next navigation and replay.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Tiro+Devanagari+Hindi&display=swap">
 <style>
@@ -30,6 +30,8 @@ h1,h2,h3,p,dl,dd{margin:0}
 .arts{transition:transform .88s cubic-bezier(.76,0,.24,1) .14s}
 .no-trans{transition:none!important}
 .art-bg{flex:0 0 calc(100% / var(--n));width:calc(100% / var(--n));height:100%;background:var(--paper) var(--card-art) center/cover no-repeat}
+.art-bg.reveal{opacity:0;transform:translateY(10px);transition:opacity .6s cubic-bezier(.2,.7,.2,1) .14s,transform .6s cubic-bezier(.2,.7,.2,1) .14s}
+.art-bg.reveal.active{opacity:1;transform:none}
 .grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .2 0 0 0 .25 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .slide{flex:0 0 calc(100% / var(--n));width:calc(100% / var(--n));height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
   padding-top:var(--pt,25vh);padding-bottom:var(--pb,22vh);padding-top:var(--pt,25cqh);padding-bottom:var(--pb,22cqh);
@@ -140,7 +142,7 @@ h1,h2,h3,p,dl,dd{margin:0}
   .stage.opened .dl{transform:rotateY(-145deg)}
   .stage.opened .dr{transform:rotateY(145deg)}
   .seal{animation:none}
-  .stage.opened .arts,.stage.opened .track{transition:none!important}
+  .stage.opened .arts,.stage.opened .track,.stage.opened .art-bg.reveal{transition:none!important}
   .stage.opened .rz{opacity:1;transform:none;transition:none!important}
   .stage.opened .track{transform:translateX(0)!important}
   .viewport{overflow-x:auto;scroll-snap-type:x mandatory}
@@ -212,10 +214,11 @@ h1,h2,h3,p,dl,dd{margin:0}
       html:fn('Haldi','Function','Monday · 25 January 2027','02:00 PM','॥ हल्दी ॥')},
     {bg:'backgrounds/sangeet.png',acc:'#9C2248',acc2:'#3E5A22',pt:'31cqh',pb:'27cqh',mw:'242px',
       html:fn('Sangeet','Ceremony','Monday · 25 January 2027','07:00 PM onwards','॥ संगीत ॥')},
-    {bg:'backgrounds/wedding.png',acc:'#7A142B',acc2:'#4A3114',pt:'22cqh',pb:'29cqh',mw:'244px',
-      html:R('deva','॥ शुभ विवाह ॥',0)+R('script','Wedding',.08,'h2')+R('script b','Ceremony',.16)+R('couple','Ankit &amp; Avani',.24)+ORN+R('banner','Tuesday · 26 January 2027',.36)+R('row',ICO('clock')+'09:00 · Nikasi',.44)+R('row',ICO('clock')+'12:15 · Panigrahan',.52)+R('row',ICO('pin')+VEN,.6)+R('addr',ADR,.68)},
+    {bg:'backgrounds/nikasi_final_card.png',acc:'#7A142B',acc2:'#7A4B0E',pt:'11.5cqh',pb:'43.5cqh',mw:'280px',label:'Nikasi, Ankit and Avani, Tuesday 26 January 2027 at 9:00 AM, Swasti Dham Mangalik Bhawan, Jahazpur, Bhilwara, Rajasthan',html:'',reveal:true},
+    {bg:'backgrounds/panigrahan_sanskar_final_card.png',acc:'#7A142B',acc2:'#7A4B0E',pt:'12cqh',pb:'38cqh',mw:'280px',label:'Panigrahan Sanskar, Ankit and Avani, Tuesday 26 January 2027 at 12:15 PM, Swasti Dham Mangalik Bhawan, Jahazpur, Bhilwara, Rajasthan',html:'',reveal:true},
     {bg:'backgrounds/pheras.png',acc:'#9C1B2B',acc2:'#7A4B0E',pt:'27cqh',pb:'26cqh',mw:'240px',
-      html:fn('Reception &amp;','Dinner','Tuesday · 26 January 2027','04:30 PM','')},
+      html:fn('Pheras','Ceremony','Tuesday · 26 January 2027','02:00 PM','॥ फेरे ॥')},
+    {bg:'backgrounds/reception_final_card.png',acc:'#142B6F',acc2:'#7A4B0E',pt:'15cqh',pb:'35cqh',mw:'280px',label:'Reception, Ankit and Avani, Tuesday 26 January 2027 at 4:30 PM, Swasti Dham Mangalik Bhawan, Jahazpur, Bhilwara, Rajasthan',html:'',reveal:true},
     {bg:'backgrounds/thank_you.png',acc:'#2E4D1E',acc2:'#6E1423',pt:'29cqh',pb:'23cqh',mw:'250px',
       html:R('script thanks','Thank You',0,'h2')+R('lede','Your blessings and presence will make our celebrations complete.',.18)+ORN+R('couple','Ankit &amp; Avani',.38)+R('fine','Patni &amp; Shah families',.52)
         +'<div class="thank-actions rz" style="--d:.68s"><a class="mapbtn sm" href="'+MAP+'" target="_blank" rel="noopener">'+ICO('pin')+'View map</a><button class="replay-sm" id="replay" type="button" aria-label="Replay invitation from start">↺ Replay</button></div>'}
@@ -230,11 +233,15 @@ h1,h2,h3,p,dl,dd{margin:0}
   PAGES.forEach(function(p){
     var bgUrl='url('+encodeURI(p.bg)+')';
     var slideStyle='--card-art:'+bgUrl+';--acc:'+p.acc+';--acc2:'+p.acc2+';--pt:'+p.pt+';--pb:'+p.pb+';--mw:'+p.mw;
-    arts.insertAdjacentHTML('beforeend','<div class="art-bg" style="--card-art:'+bgUrl+'"></div>');
-    track.insertAdjacentHTML('beforeend','<section class="slide" style="'+slideStyle+'"><div class="inner">'+p.html+'</div></section>');
+    arts.insertAdjacentHTML('beforeend','<div class="art-bg'+(p.reveal?' reveal':'')+'" style="--card-art:'+bgUrl+'"></div>');
+    track.insertAdjacentHTML('beforeend','<section class="slide"'+(p.label?' aria-label="'+p.label+'"':'')+' style="'+slideStyle+'"><div class="inner">'+p.html+'</div></section>');
   });
 
-  var slides=track.querySelectorAll('.slide');
+  var slides=track.querySelectorAll('.slide'),artSlides=arts.querySelectorAll('.art-bg');
+  function syncArtReveal(idx){
+    artSlides.forEach(function(a){a.classList.remove('active')});
+    if(PAGES[idx].reveal)artSlides[idx].classList.add('active');
+  }
   function syncSound(){
     soundToggle.textContent='♫';
     soundToggle.setAttribute('aria-pressed',String(soundEnabled));
@@ -284,6 +291,7 @@ h1,h2,h3,p,dl,dd{margin:0}
   function goTo(idx,instant){
     idx=Math.max(0,Math.min(total-1,idx));
     current=idx;
+    syncArtReveal(current);
     if(instant){arts.classList.add('no-trans');track.classList.add('no-trans')}
     var pct=(-current*100/total)+'%';
     arts.style.transform='translateX('+pct+')';
@@ -303,6 +311,7 @@ h1,h2,h3,p,dl,dd{margin:0}
     syncNav();
     openTimer=setTimeout(function(){
       slides[current].classList.add('active');
+      syncArtReveal(current);
       scheduleNext(8000);
     },q?120:2200);
   }
